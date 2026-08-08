@@ -1,2 +1,1 @@
-# E-Commerce-Customer-Segmentation-Market-Basket-Analysis
-E-commerce customer segmentation and market basket analysis using K-Means clustering, PCA, and Apriori association rule mining to identify customer groups and frequently purchased product combinations for cross-selling strategies.
+ShopInsight AI\nLogin: admin / 1234\nRun: python -m pip install -r requirements.txt; python src\\generate_data.py; python src\\segmentation.py; python src\\market_basket.py; python -m streamlit run app.py\n
